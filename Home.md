@@ -1,4 +1,4 @@
-[허브 홈](https://kapanet-dev.github.io/) · [MCP 설치](https://kapanet-dev.github.io/kapa_mcp/) · [자료 안내](https://kapanet-dev.github.io/resources/)
+[허브 홈](https://kapanet.dev/) · [MCP 설치](https://kapanet.dev/kapa_mcp/) · [자료 안내](https://kapanet.dev/resources/)
 
 # kapanet-dev
 
